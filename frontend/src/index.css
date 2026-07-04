@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans selection:bg-indigo-500 selection:text-white;
+  }
+}
+
+/* Custom Scrollbar for Chat and Content panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.15);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.3);
+}
+
+/* Background pulse glow animations */
+.glow-spot {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, rgba(99, 102, 241, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(50px);
+}
+
+/* FDA Nutrition facts styling helper */
+.fda-label-container {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #000000;
+  background-color: #ffffff;
+  padding: 16px;
+  border: 1px solid #000000;
+}
+
+.fda-thick-line {
+  height: 8px;
+  background-color: #000000;
+  margin: 4px 0;
+}
+
+.fda-medium-line {
+  height: 4px;
+  background-color: #000000;
+  margin: 4px 0;
+}
+
+.fda-thin-line {
+  height: 1px;
+  background-color: #000000;
+  margin: 4px 0;
+}
